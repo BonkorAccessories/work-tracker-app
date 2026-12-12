@@ -45,10 +45,10 @@
 | Onglet | Description |
 |---|---|
 | 📆 **Calendrier** | Saisie manuelle des heures de travail (arrivée, départ, pause). Jours fériés en rouge et congés affichés. |
-| 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec calcul automatique du salaire estimé selon le taux horaire. |
+| 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec le salaire brut estimé (heures sup comprises), le net estimé et les paniers repas. |
 | 📋 **Historique** | Liste chronologique de toutes les sessions enregistrées, avec durée et temps de pause pour chaque journée. |
 | ☀️ **Congés** | Soldes N-1 et N calculés d'après les jours saisis (droit français), compte à rebours avant les prochaines vacances, pose de congés et soldes de départ à recopier depuis la fiche de paie. |
-| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
+| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), paie (taux des heures sup, retenues, panier repas), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
 
 ---
 
@@ -59,7 +59,9 @@
 - 💱 **8 monnaies** : € $ £ ₺ CHF zł R$ CA$ (le symbole change, pas les montants)
 - 📊 **Statistiques** par semaine, par mois ou pour un mois au choix
 - 🌙 **Horaires de nuit** gérés (ex. 22h → 6h, la fin est comptée le lendemain)
-- 💰 **Calcul automatique du salaire** selon ton taux horaire
+- 💰 **Calcul automatique du salaire** selon ton taux horaire, avec le **net estimé**
+- ⏰ **Heures supplémentaires** comptées par semaine : +25 % de la 36e à la 43e heure, +50 % dès la 44e (taux modifiables selon ton accord d'entreprise)
+- 🥪 **Panier repas** par jour travaillé, avec une durée minimum (souvent 6 h selon la convention collective) ; sans retenues jusqu'à 7,50 € par repas (plafond URSSAF 2026)
 - ☀️ **Congés payés** : soldes N-1 et N estimés en jours ouvrables ou ouvrés, congés affichés sur le calendrier
 - 🤒 **Arrêts maladie et absences** : l'arrêt maladie fait acquérir 2 jours par mois (24 max), l'accident du travail, la maternité ou la paternité comptent comme du travail ; un arrêt pendant les congés payés rend les jours couverts
 - ⏳ **Compte à rebours** avant tes prochains congés payés, en jours, heures, minutes et secondes
@@ -74,6 +76,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.5** | 12 déc. 2026 | Heures supplémentaires (+25 % / +50 %), salaire net estimé, panier repas, carte Paie dans Réglages |
 | **2.4** | 12 déc. 2026 | Curseur de transparence du haut et de la barre du bas dans Réglages, haut de l'écran arrondi |
 | 2.3.1 | 12 déc. 2026 | Barre du bas un peu plus transparente dans tous les styles |
 | **2.3** | 12 déc. 2026 | Nouvelle barre du bas : pilule flottante en verre, icônes seules |

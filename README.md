@@ -48,7 +48,7 @@
 | 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec le salaire brut estimé (heures sup comprises), le net estimé et les paniers repas. |
 | 📋 **Historique** | Liste chronologique de toutes les sessions enregistrées, avec durée et temps de pause pour chaque journée. |
 | ☀️ **Congés** | Soldes N-1 et N calculés d'après les jours saisis (droit français), compte à rebours avant les prochaines vacances, pose de congés et soldes de départ à recopier depuis la fiche de paie. |
-| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), paie (taux des heures sup, retenues, panier repas), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
+| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), paie (à l'heure ou au mois, taux des heures sup, retenues, panier repas), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
 
 ---
 
@@ -60,6 +60,7 @@
 - 📊 **Statistiques** par semaine, par mois ou pour un mois au choix
 - 🌙 **Horaires de nuit** gérés (ex. 22h → 6h, la fin est comptée le lendemain)
 - 💰 **Calcul automatique du salaire** selon ton taux horaire, avec le **net estimé** (réduction légale de 11,31 % sur les heures sup) et un bouton **« Calculer avec ma fiche de paie »** qui trouve tes vraies retenues
+- 🗓️ **Payé à l'heure ou au mois** : en mensualisé, 151,67 h de base chaque mois (35 h × 52 semaines ÷ 12), plus les heures sup
 - ⏰ **Heures supplémentaires** comptées par semaine : +25 % de la 36e à la 43e heure, +50 % dès la 44e (taux modifiables selon ton accord d'entreprise)
 - 🥪 **Panier repas** par jour travaillé, avec une durée minimum (souvent 6 h selon la convention collective) , ajouté au net sans retenue comme sur la fiche de paie
 - ☀️ **Congés payés** : soldes N-1 et N estimés en jours ouvrables ou ouvrés, congés affichés sur le calendrier
@@ -76,6 +77,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.7** | 12 déc. 2026 | Option « Payé au mois » : 151,67 h de base par mois plus les heures sup, comme sur une fiche de paie mensualisée |
 | **2.6** | 12 déc. 2026 | Net estimé plus juste (réduction sur les heures sup, panier sans retenue, vérifié sur un vrai bulletin), bouton « Calculer avec ma fiche de paie » |
 | **2.5** | 12 déc. 2026 | Heures supplémentaires (+25 % / +50 %), salaire net estimé, panier repas, carte Paie dans Réglages |
 | **2.4** | 12 déc. 2026 | Curseur de transparence du haut et de la barre du bas dans Réglages, haut de l'écran arrondi |

@@ -74,6 +74,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 2.3.1 | 12 déc. 2026 | Barre du bas un peu plus transparente dans tous les styles |
 | **2.3** | 12 déc. 2026 | Nouvelle barre du bas : pilule flottante en verre, icônes seules |
 | 2.2.1 | 16 nov. 2026 | Le bouton de l'onglet Congés affiche « Arrêt maladie » ou « Autre absence » selon le type choisi |
 | **2.2** | 11 nov. 2026 | Compte à rebours avant les vacances, arrêt maladie possible pendant les congés payés (jours rendus), styles GTA 6 et Marvel, police de chaque style dans toute l'app |

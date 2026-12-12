@@ -48,7 +48,7 @@
 | 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec calcul automatique du salaire estimé selon le taux horaire. |
 | 📋 **Historique** | Liste chronologique de toutes les sessions enregistrées, avec durée et temps de pause pour chaque journée. |
 | ☀️ **Congés** | Soldes N-1 et N calculés d'après les jours saisis (droit français), compte à rebours avant les prochaines vacances, pose de congés et soldes de départ à recopier depuis la fiche de paie. |
-| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel) et, tout en bas, sauvegarde : export et import des données au format JSON. |
+| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
 
 ---
 
@@ -74,6 +74,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.4** | 12 déc. 2026 | Curseur de transparence du haut et de la barre du bas dans Réglages, haut de l'écran arrondi |
 | 2.3.1 | 12 déc. 2026 | Barre du bas un peu plus transparente dans tous les styles |
 | **2.3** | 12 déc. 2026 | Nouvelle barre du bas : pilule flottante en verre, icônes seules |
 | 2.2.1 | 16 nov. 2026 | Le bouton de l'onglet Congés affiche « Arrêt maladie » ou « Autre absence » selon le type choisi |

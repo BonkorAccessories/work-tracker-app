@@ -59,9 +59,9 @@
 - 💱 **8 monnaies** : € $ £ ₺ CHF zł R$ CA$ (le symbole change, pas les montants)
 - 📊 **Statistiques** par semaine, par mois ou pour un mois au choix
 - 🌙 **Horaires de nuit** gérés (ex. 22h → 6h, la fin est comptée le lendemain)
-- 💰 **Calcul automatique du salaire** selon ton taux horaire, avec le **net estimé**
+- 💰 **Calcul automatique du salaire** selon ton taux horaire, avec le **net estimé** (réduction légale de 11,31 % sur les heures sup) et un bouton **« Calculer avec ma fiche de paie »** qui trouve tes vraies retenues
 - ⏰ **Heures supplémentaires** comptées par semaine : +25 % de la 36e à la 43e heure, +50 % dès la 44e (taux modifiables selon ton accord d'entreprise)
-- 🥪 **Panier repas** par jour travaillé, avec une durée minimum (souvent 6 h selon la convention collective) ; sans retenues jusqu'à 7,50 € par repas (plafond URSSAF 2026)
+- 🥪 **Panier repas** par jour travaillé, avec une durée minimum (souvent 6 h selon la convention collective) , ajouté au net sans retenue comme sur la fiche de paie
 - ☀️ **Congés payés** : soldes N-1 et N estimés en jours ouvrables ou ouvrés, congés affichés sur le calendrier
 - 🤒 **Arrêts maladie et absences** : l'arrêt maladie fait acquérir 2 jours par mois (24 max), l'accident du travail, la maternité ou la paternité comptent comme du travail ; un arrêt pendant les congés payés rend les jours couverts
 - ⏳ **Compte à rebours** avant tes prochains congés payés, en jours, heures, minutes et secondes
@@ -76,6 +76,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.6** | 12 déc. 2026 | Net estimé plus juste (réduction sur les heures sup, panier sans retenue, vérifié sur un vrai bulletin), bouton « Calculer avec ma fiche de paie » |
 | **2.5** | 12 déc. 2026 | Heures supplémentaires (+25 % / +50 %), salaire net estimé, panier repas, carte Paie dans Réglages |
 | **2.4** | 12 déc. 2026 | Curseur de transparence du haut et de la barre du bas dans Réglages, haut de l'écran arrondi |
 | 2.3.1 | 12 déc. 2026 | Barre du bas un peu plus transparente dans tous les styles |

@@ -80,6 +80,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 2.8.2 | 13 déc. 2026 | La fenêtre du rapport Excel / PDF est en verre : sa transparence suit le réglage des barres |
 | 2.8.1 | 13 déc. 2026 | Le PDF du rapport est créé directement dans l'appli et téléchargé comme l'Excel (il ne s'ouvrait pas dans l'appli installée sur iPhone) |
 | 2.8.0 | 13 déc. 2026 | Objectif d'heures (semaine et mois) ; rapport Excel / PDF avec cases à cocher ; Réglages rangés en groupes (réglages des congés déplacés dedans) ; bouton « Police d'origine » ; suppression par sélection dans Calendrier, Historique et Congés ; Historique séparé par mois |
 | 2.7.2 | 13 déc. 2026 | Stats : le salaire net s'affiche en gros, le brut en petit dessous |

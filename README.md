@@ -77,6 +77,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 2.7.2 | 13 déc. 2026 | Stats : le salaire net s'affiche en gros, le brut en petit dessous |
 | 2.7.1 | 12 déc. 2026 | Transparence des barres réglable jusqu'à 90 % (au lieu de 70 %) |
 | **2.7** | 12 déc. 2026 | Option « Payé au mois » : 151,67 h de base par mois plus les heures sup, comme sur une fiche de paie mensualisée |
 | **2.6** | 12 déc. 2026 | Net estimé plus juste (réduction sur les heures sup, panier sans retenue, vérifié sur un vrai bulletin), bouton « Calculer avec ma fiche de paie » |

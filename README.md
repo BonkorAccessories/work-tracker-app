@@ -44,11 +44,11 @@
 
 | Onglet | Description |
 |---|---|
-| 📆 **Calendrier** | Saisie manuelle des heures de travail (arrivée, départ, pause). Jours fériés en rouge et congés affichés. |
-| 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec le salaire brut estimé (heures sup comprises), le net estimé et les paniers repas. |
-| 📋 **Historique** | Liste chronologique de toutes les sessions enregistrées, avec durée et temps de pause pour chaque journée. |
-| ☀️ **Congés** | Soldes N-1 et N calculés d'après les jours saisis (droit français), compte à rebours avant les prochaines vacances, pose de congés et soldes de départ à recopier depuis la fiche de paie. |
-| ⚙️ **Réglages** | Langue, monnaie, thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), paie (à l'heure ou au mois, taux des heures sup, retenues, panier repas), transparence des barres et, tout en bas, sauvegarde : export et import des données au format JSON. |
+| 📆 **Calendrier** | Saisie manuelle des heures de travail (arrivée, départ, pause). Jours fériés en rouge et congés affichés. Bouton « Sélectionner » pour supprimer des sessions du jour. |
+| 📊 **Stats** | Statistiques de la semaine en cours (lundi → dimanche), du mois en cours et de n'importe quel mois au choix, avec le salaire brut estimé (heures sup comprises), le net estimé, les paniers repas et une barre de progression vers ton objectif d'heures. |
+| 📋 **Historique** | Liste de toutes les sessions, rangées par mois selon la date travaillée, avec durée et pause de chaque journée. Bouton « Sélectionner » pour en supprimer plusieurs d'un coup. |
+| ☀️ **Congés** | Soldes N-1 et N calculés d'après les jours saisis (droit français), compte à rebours avant les prochaines vacances, pose de congés et suppression par sélection. |
+| ⚙️ **Réglages** | Rangés en 4 groupes. **Général** : paie (à l'heure ou au mois, heures sup, retenues, panier repas), objectif d'heures, réglages des congés (région, unité, soldes de départ). **Apparence** : thème clair / sombre, style (Original, Simpson, Minecraft, Cyberpunk, GTA 6, Marvel), police d'origine, transparence des barres. **Langue et monnaie**. **Mes données** : rapport Excel / PDF, sauvegarde et restauration (JSON). |
 
 ---
 
@@ -67,8 +67,11 @@
 - 🤒 **Arrêts maladie et absences** : l'arrêt maladie fait acquérir 2 jours par mois (24 max), l'accident du travail, la maternité ou la paternité comptent comme du travail ; un arrêt pendant les congés payés rend les jours couverts
 - ⏳ **Compte à rebours** avant tes prochains congés payés, en jours, heures, minutes et secondes
 - 📅 **Jours fériés** de métropole, d'Alsace-Moselle ou d'outre-mer selon ta région : en rouge sur le calendrier, avec leur nom quand tu appuies dessus
+- 🎯 **Objectif d'heures** par semaine et par mois, avec une barre de progression dans Stats
+- 📄 **Rapport Excel / PDF** : choisis la période et coche ce que tu veux ajouter (pointages, heures, salaire, paniers, congés)
+- 🗑️ **Suppression par sélection** : petits cercles à cocher et bouton Supprimer dans le Calendrier, l'Historique et les Congés
 - 💾 **Sauvegarde et restauration** des données via export/import de fichier JSON
-- 🌗 **Thème clair / sombre** et 6 styles au choix, chacun avec sa propre police
+- 🌗 **Thème clair / sombre** et 6 styles au choix, chacun avec sa propre police (ou la police d'origine, au choix)
 - ⏱️ **Écran de démarrage** animé avec le logo de l'app, aux couleurs du style choisi
 
 ---
@@ -77,6 +80,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 2.8.0 | 13 déc. 2026 | Objectif d'heures (semaine et mois) ; rapport Excel / PDF avec cases à cocher ; Réglages rangés en groupes (réglages des congés déplacés dedans) ; bouton « Police d'origine » ; suppression par sélection dans Calendrier, Historique et Congés ; Historique séparé par mois |
 | 2.7.2 | 13 déc. 2026 | Stats : le salaire net s'affiche en gros, le brut en petit dessous |
 | 2.7.1 | 12 déc. 2026 | Transparence des barres réglable jusqu'à 90 % (au lieu de 70 %) |
 | **2.7** | 12 déc. 2026 | Option « Payé au mois » : 151,67 h de base par mois plus les heures sup, comme sur une fiche de paie mensualisée |

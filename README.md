@@ -63,7 +63,7 @@
 - 🗓️ **Payé à l'heure ou au mois** : en mensualisé, 151,67 h de base chaque mois (35 h × 52 semaines ÷ 12), plus les heures sup
 - ⏰ **Heures supplémentaires** comptées par semaine : +25 % de la 36e à la 43e heure, +50 % dès la 44e (taux modifiables selon ton accord d'entreprise)
 - 🥪 **Panier repas** par jour travaillé, avec une durée minimum (souvent 6 h selon la convention collective) , ajouté au net sans retenue comme sur la fiche de paie
-- ☀️ **Congés payés** : soldes N-1 et N estimés en jours ouvrables ou ouvrés, congés affichés sur le calendrier
+- ☀️ **Congés payés** : soldes N-1 et N estimés en jours ouvrables ou ouvrés, congés affichés sur le calendrier, salaire des jours posés compté dans les Stats
 - 🤒 **Arrêts maladie et absences** : l'arrêt maladie fait acquérir 2 jours par mois (24 max), l'accident du travail, la maternité ou la paternité comptent comme du travail ; un arrêt pendant les congés payés rend les jours couverts
 - ⏳ **Compte à rebours** avant tes prochains congés payés, en jours, heures, minutes et secondes
 - 📅 **Jours fériés** de métropole, d'Alsace-Moselle ou d'outre-mer selon ta région : en rouge sur le calendrier, avec leur nom quand tu appuies dessus
@@ -80,6 +80,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.9** | 27 déc. 2026 | Salaire des congés payés : ajouté au salaire si tu es payé à l'heure (7 h par jour, semaine de 5 jours), déjà compris si tu es payé au mois, même pour un mois entier en congé ; affiché dans Stats et dans le rapport Excel / PDF |
 | 2.8.2 | 13 déc. 2026 | La fenêtre du rapport Excel / PDF est en verre : sa transparence suit le réglage des barres |
 | 2.8.1 | 13 déc. 2026 | Le PDF du rapport est créé directement dans l'appli et téléchargé comme l'Excel (il ne s'ouvrait pas dans l'appli installée sur iPhone) |
 | 2.8.0 | 13 déc. 2026 | Objectif d'heures (semaine et mois) ; rapport Excel / PDF avec cases à cocher ; Réglages rangés en groupes (réglages des congés déplacés dedans) ; bouton « Police d'origine » ; suppression par sélection dans Calendrier, Historique et Congés ; Historique séparé par mois |

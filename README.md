@@ -80,6 +80,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| **2.10** | 30 déc. 2026 | Mode sombre en vrai noir pour les styles Original et Marvel : sur un écran OLED, les pixels du fond sont éteints |
 | **2.9** | 27 déc. 2026 | Salaire des congés payés : ajouté au salaire si tu es payé à l'heure (7 h par jour, semaine de 5 jours), déjà compris si tu es payé au mois, même pour un mois entier en congé ; affiché dans Stats et dans le rapport Excel / PDF |
 | 2.8.2 | 13 déc. 2026 | La fenêtre du rapport Excel / PDF est en verre : sa transparence suit le réglage des barres |
 | 2.8.1 | 13 déc. 2026 | Le PDF du rapport est créé directement dans l'appli et téléchargé comme l'Excel (il ne s'ouvrait pas dans l'appli installée sur iPhone) |

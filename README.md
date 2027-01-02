@@ -78,6 +78,7 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| 2.11.1 | 2 janv. 2027 | Polices intégrées à l'appli : plus rien n'est demandé à Google, et chaque style garde sa police sans Internet |
 | **2.11** | 2 janv. 2027 | Nouveaux styles originaux : Pixel, Coucher de soleil et BD (ils remplacent les anciens, ton choix suit tout seul) ; noms des styles traduits ; l'appli s'appelle WorkTracker dans toutes les langues |
 | **2.10** | 30 déc. 2026 | Mode sombre en vrai noir pour deux styles : sur un écran OLED, les pixels du fond sont éteints |
 | **2.9** | 27 déc. 2026 | Salaire des congés payés : ajouté au salaire si tu es payé à l'heure (7 h par jour, semaine de 5 jours), déjà compris si tu es payé au mois, même pour un mois entier en congé ; affiché dans Stats et dans le rapport Excel / PDF |
